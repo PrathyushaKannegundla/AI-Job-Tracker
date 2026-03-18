@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "test@gmail.com",
+      "password": "test@123",
+      "resume": null
+    }
+  ],
+  "applications": [],
+  "resumeVersion": 0
+}
